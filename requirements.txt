@@ -1,0 +1,2 @@
+flask>=2.3
+python-aternos==2.1.3
